@@ -32,3 +32,12 @@ supabase/.branches/
 *.njsproj
 *.sln
 *.sw?
+
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+test-results/
+playwright-report/
+*.tsbuildinfo
