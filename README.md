@@ -1,6 +1,6 @@
 # NutriLog
 
-![Authentication interface](docs/screenshots/login.png)
+![Actual dashboard running with explicitly synthetic fixtures](docs/screenshots/dashboard-demo.png)
 
 A Spanish nutrition interface with real Supabase authentication and an interactive, explicitly synthetic demonstration dashboard. Built with React, TypeScript, React Router, Tailwind CSS, Recharts and Vite.
 
